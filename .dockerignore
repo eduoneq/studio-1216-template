@@ -1,0 +1,17 @@
+node_modules
+.next
+.git
+.github
+data
+data-*
+tests/.tmp
+test-results
+playwright-report
+.brand-cache
+stt-server/.venv
+stt-server/models
+**/__pycache__
+.env
+.env.*
+!.env.example
+*.log

@@ -1,0 +1,63 @@
+{
+  "generatedBy": "Higgsfield",
+  "images": {
+    "mic": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230248_5d76cc2b-5d72-44e0-b42f-a3e7709aa52b.png",
+      "prompt": "A single studio podcast microphone on a short black desk stand, wearing a matte violet foam windscreen in the exact color #7A3BFF, beside two loosely stacked printed interview script pages with light pencil marks. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, matte materials, true colors, no glow. Style: calm cinematic product photograph, shallow depth of field, 50mm lens, eye level slightly above the table. Composition: the microphone and pages sit in the right third of the frame, the left two thirds are calm empty wall and table. Exclusions: no text, no letters, no numbers, no logos, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    },
+    "headphones": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230823_b56b61cb-2790-4434-b78e-bb21fc7e5fae.png",
+      "prompt": "A single pair of closed-back studio headphones with matte violet ear cushions in the exact color #7A3BFF, resting on a closed plain grey notebook. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, matte materials, true colors, no glow. Style: calm cinematic product photograph, shallow depth of field, 50mm lens, eye level slightly above the table. Composition: the headphones sit in the right third of the frame, the left two thirds are calm empty wall and table. Exclusions: no text, no letters, no numbers, no logos, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    },
+    "script": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230823_0f3c35e4-0aac-4cef-9d4d-912af7feab00.png",
+      "prompt": "A short neat stack of printed interview script pages held together by one matte violet binder clip in the exact color #7A3BFF, with a plain graphite pencil lying beside it. The printed lines are tiny and unreadable. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, matte materials, true colors, no glow. Style: calm cinematic product photograph, shallow depth of field, 50mm lens, seen slightly from above. Composition: the stack sits in the right third of the frame, the left two thirds are calm empty table and wall. Exclusions: no readable text, no letters, no numbers, no logos, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    },
+    "recorder": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230823_618be8a1-9875-495c-a9e1-46b5ac56ac79.png",
+      "prompt": "A single compact handheld audio field recorder in matte black, standing upright on its small tripod, with a violet fabric wrist strap in the exact color #7A3BFF draped on the table. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, matte materials, true colors, no glow, the small screen of the recorder is switched off. Style: calm cinematic product photograph, shallow depth of field, 50mm lens, eye level slightly above the table. Composition: the recorder sits in the right third of the frame, the left two thirds are calm empty wall and table. Exclusions: no text, no letters, no numbers, no logos, no brand marks, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    },
+    "quotes": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230821_078e69b1-3403-4d33-9a27-07c4b4e343dc.png",
+      "prompt": "Two chunky hand-cut shapes of thick matte violet card stock in the exact color #7A3BFF, each shaped like a large curved comma, standing side by side on edge like a pair of opening quotation marks, casting soft shadows. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, paper fibre visible up close, true colors, no glow. Style: calm cinematic still life photograph, shallow depth of field, 50mm lens, eye level. Composition: the two shapes sit in the right third of the frame, the left two thirds are calm empty wall and table. Exclusions: no text, no letters, no numbers, no logos, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    },
+    "chairs": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230822_392b2adb-297e-461d-8709-9806ea0b2361.png",
+      "prompt": "Two simple wooden chairs facing each other across a small round side table in a bright, empty studio room, one chair has a violet upholstered seat in the exact color #7A3BFF and the other a light grey seat, a single glass of water on the table. Setting: plain light warm-grey walls and floor of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a large window on the left, gentle natural shadows, matte materials, true colors, no glow. Style: calm cinematic interior photograph, 35mm lens, eye level. Composition: the chairs and table sit in the right half of the frame, the left half is calm empty wall and floor. Exclusions: no text, no letters, no numbers, no logos, no user interface, no watermark, no people, no plants, no neon, no gradients, no lens flare."
+    },
+    "mugs": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230822_c66cda28-6faa-4935-9baa-f31acafaf9ea.png",
+      "prompt": "Two ceramic mugs on a table as if two people just sat down to talk, one mug glazed matte violet in the exact color #7A3BFF and one plain white, with a slim black smartphone lying face down between them. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, matte materials, true colors, no glow, no steam. Style: calm cinematic still life photograph, shallow depth of field, 50mm lens, eye level slightly above the table. Composition: the mugs sit in the right third of the frame, the left two thirds are calm empty wall and table. Exclusions: no text, no letters, no numbers, no logos, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    },
+    "pencil": {
+      "model": "gpt_image_2_6",
+      "source": "hf_20261124_230822_61f442a6-d6af-40ab-8417-24fe52edc463.png",
+      "prompt": "A single printed transcript page lying flat on a table with a few short violet pencil underlines in the exact color #7A3BFF, and a violet pencil resting diagonally across the page. The printed lines are tiny and unreadable. Setting: a plain, very light warm-grey tabletop (#F5F5F5), nothing else on it. Light: soft overcast daylight from the left, gentle natural contact shadows, matte paper, true colors, no glow. Style: calm cinematic still life photograph seen from above at a slight angle, 50mm lens, shallow depth of field. Composition: the page and pencil occupy the right half of the frame, the left half is calm empty table. Exclusions: no readable text, no letters, no numbers, no logos, no user interface, no watermark, no people, no hands, no neon, no gradients, no lens flare."
+    }
+  },
+  "singles": {
+    "login-portrait": {
+      "model": "gpt_image_2_6 (2:3) + bytedance_image_upscale (2k)",
+      "source": "hf_20261125_025520_ff73e684-716f-4d8c-8e0f-beb6d77871e4.png",
+      "prompt": "A single studio podcast microphone on a short black desk stand, wearing a matte violet foam windscreen in the exact color #7A3BFF, beside two loosely stacked printed interview script pages with light pencil marks. Setting: a plain, very light warm-grey tabletop meeting a plain wall of the same tone (#F5F5F5), nothing else in the room. Light: soft overcast daylight from a window on the left, gentle natural contact shadows, matte materials, true colors, no glow. Style: calm cinematic product photograph, shallow depth of field, 50mm lens, eye level slightly above the table. Composition: vertical portrait frame, the microphone and pages sit in the lower middle of the frame, the upper half is calm empty wall. Exclusions: no text, no letters, no numbers, no logos, no user interface, no watermark, no people, no neon, no gradients, no lens flare."
+    }
+  },
+  "mockups": {
+    "laptop-greenscreen": {
+      "model": "nano_banana_2",
+      "source": "hf_20261026_144602_b13760ba-5d3e-47b5-be65-0356164eaa84.png"
+    },
+    "tablet-greenscreen": {
+      "model": "nano_banana_2",
+      "source": "hf_20261026_144603_8fd41244-7d3d-45bd-b98b-aefeb50d0c0f.png"
+    }
+  },
+  "videos": {}
+}

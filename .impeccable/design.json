@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-25T02:56:58+00:00",
+  "title": "Design System: 스튜디오1216",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "스튜디오 보라",
+        "canonical": "#7a3bff",
+        "oklch": "oklch(55.6% 0.264 289.4)",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1580",
+          "#5a23cc",
+          "#6429e6",
+          "#7a3bff",
+          "#9166ff",
+          "#c9b3ff",
+          "#f1ebff"
+        ],
+        "cssVar": "--palette-primary",
+        "dark": "#c4b5fd"
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "누른 보라 (hover)",
+        "canonical": "#6429e6",
+        "oklch": "oklch(49.5% 0.254 286.9)",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1580",
+          "#5a23cc",
+          "#6429e6",
+          "#7a3bff",
+          "#9166ff",
+          "#c9b3ff",
+          "#f1ebff"
+        ],
+        "cssVar": "--palette-primary-hover",
+        "dark": "#ddd6fe"
+      },
+      "primary-pressed": {
+        "role": "primary",
+        "displayName": "누른 보라 (pressed)",
+        "canonical": "#5a23cc",
+        "oklch": "oklch(45.4% 0.232 287.8)",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1580",
+          "#5a23cc",
+          "#6429e6",
+          "#7a3bff",
+          "#9166ff",
+          "#c9b3ff",
+          "#f1ebff"
+        ],
+        "cssVar": "--palette-primary-pressed",
+        "dark": "#a78bfa"
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "옅은 보라 면",
+        "canonical": "#f1ebff",
+        "oklch": "oklch(95.1% 0.027 299.6)",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1580",
+          "#5a23cc",
+          "#6429e6",
+          "#7a3bff",
+          "#9166ff",
+          "#c9b3ff",
+          "#f1ebff"
+        ],
+        "cssVar": "--palette-accent",
+        "dark": "#2e1065"
+      },
+      "secondary-ink": {
+        "role": "primary",
+        "displayName": "옅은 보라 면 위 글자",
+        "canonical": "#5a23cc",
+        "oklch": "oklch(45.4% 0.232 287.8)",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1580",
+          "#5a23cc",
+          "#6429e6",
+          "#7a3bff",
+          "#9166ff",
+          "#c9b3ff",
+          "#f1ebff"
+        ],
+        "cssVar": "--palette-secondary-ink",
+        "dark": "#f1ebff"
+      },
+      "logo-violet": {
+        "role": "primary",
+        "displayName": "로고 보라",
+        "canonical": "#6a38fd",
+        "oklch": "oklch(53.7% 0.266 284.7)",
+        "tonalRamp": [
+          "#0e003a",
+          "#26006e",
+          "#4115a6",
+          "#5e30e2",
+          "#7b5bff",
+          "#9b8cff",
+          "#bfb8ff",
+          "#e5e4ff"
+        ],
+        "note": "팔레트 변수 없음. 로고 벡터(public/brand/logo)와 핵심 발언 따옴표에만 쓰는 고정값. 어두운 화면의 따옴표는 primary 를 따른다."
+      },
+      "highlight": {
+        "role": "secondary",
+        "displayName": "형광펜 노랑",
+        "canonical": "#fde68a",
+        "oklch": "oklch(92.4% 0.115 95.7)",
+        "tonalRamp": [
+          "#120a00",
+          "#2f2400",
+          "#504100",
+          "#746000",
+          "#96822c",
+          "#b6a563",
+          "#d7ca95",
+          "#f9efc8"
+        ],
+        "cssVar": "--palette-highlight",
+        "dark": "#854d0e"
+      },
+      "highlight-soft": {
+        "role": "secondary",
+        "displayName": "형광펜 옅은 노랑",
+        "canonical": "#fffbeb",
+        "oklch": "oklch(98.7% 0.021 95.3)",
+        "tonalRamp": [
+          "#120a00",
+          "#2f2400",
+          "#504100",
+          "#746000",
+          "#96822c",
+          "#b6a563",
+          "#d7ca95",
+          "#f9efc8"
+        ],
+        "cssVar": "--palette-highlight-soft",
+        "dark": "#451a03"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "종이",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 0.0)",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ],
+        "cssVar": "--palette-paper",
+        "dark": "#0f172a"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "회색 면",
+        "canonical": "#f5f5f5",
+        "oklch": "oklch(97.0% 0.000 0.0)",
+        "tonalRamp": [
+          "#1a1b1c",
+          "#333536",
+          "#4b4e4f",
+          "#575b5c",
+          "#6b6e71",
+          "#a7aaad",
+          "#ced0d1",
+          "#f5f5f5"
+        ],
+        "cssVar": "--palette-surface",
+        "dark": "#1e293b"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "머리카락 선",
+        "canonical": "#e2e8f0",
+        "oklch": "oklch(92.9% 0.013 255.5)",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ],
+        "cssVar": "--palette-line",
+        "dark": "#334155"
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "진한 선",
+        "canonical": "#ced0d1",
+        "oklch": "oklch(85.6% 0.003 228.8)",
+        "tonalRamp": [
+          "#1a1b1c",
+          "#333536",
+          "#4b4e4f",
+          "#575b5c",
+          "#6b6e71",
+          "#a7aaad",
+          "#ced0d1",
+          "#f5f5f5"
+        ],
+        "cssVar": "--palette-line-strong",
+        "dark": "#475569"
+      },
+      "wave": {
+        "role": "neutral",
+        "displayName": "파형 회색",
+        "canonical": "#bfc4cb",
+        "oklch": "oklch(81.8% 0.011 256.7)",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ],
+        "cssVar": "--palette-wave",
+        "dark": "#475569"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "잉크",
+        "canonical": "#0f172a",
+        "oklch": "oklch(20.8% 0.040 265.8)",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ],
+        "cssVar": "--palette-ink",
+        "dark": "#f8fafc"
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "흐린 잉크",
+        "canonical": "#575b5c",
+        "oklch": "oklch(46.8% 0.005 214.3)",
+        "tonalRamp": [
+          "#1a1b1c",
+          "#333536",
+          "#4b4e4f",
+          "#575b5c",
+          "#6b6e71",
+          "#a7aaad",
+          "#ced0d1",
+          "#f5f5f5"
+        ],
+        "cssVar": "--palette-muted-ink",
+        "dark": "#cbd5e1"
+      },
+      "subtle-ink": {
+        "role": "neutral",
+        "displayName": "옅은 잉크",
+        "canonical": "#6b6e71",
+        "oklch": "oklch(53.7% 0.006 247.9)",
+        "tonalRamp": [
+          "#1a1b1c",
+          "#333536",
+          "#4b4e4f",
+          "#575b5c",
+          "#6b6e71",
+          "#a7aaad",
+          "#ced0d1",
+          "#f5f5f5"
+        ],
+        "cssVar": "--palette-subtle-ink",
+        "dark": "#94a3b8"
+      },
+      "success": {
+        "role": "status",
+        "displayName": "성공",
+        "canonical": "#15803d",
+        "oklch": "oklch(52.7% 0.137 150.1)",
+        "tonalRamp": [
+          "#001100",
+          "#002f0c",
+          "#005121",
+          "#157438",
+          "#409758",
+          "#73b882",
+          "#a2d9ad",
+          "#d2fbd9"
+        ],
+        "cssVar": "--palette-success",
+        "dark": "#4ade80"
+      },
+      "success-soft": {
+        "role": "status",
+        "displayName": "성공 바탕",
+        "canonical": "#f0fdf4",
+        "oklch": "oklch(98.2% 0.018 155.8)",
+        "tonalRamp": [
+          "#001100",
+          "#002f0c",
+          "#005121",
+          "#157438",
+          "#409758",
+          "#73b882",
+          "#a2d9ad",
+          "#d2fbd9"
+        ],
+        "cssVar": "--palette-success-soft",
+        "dark": "#052e16"
+      },
+      "warning": {
+        "role": "status",
+        "displayName": "주의",
+        "canonical": "#b45309",
+        "oklch": "oklch(55.5% 0.146 49.0)",
+        "tonalRamp": [
+          "#1f0100",
+          "#451200",
+          "#6e2a00",
+          "#9b4400",
+          "#c1662f",
+          "#de8f64",
+          "#f9b896",
+          "#ffe2c8"
+        ],
+        "cssVar": "--palette-warning",
+        "dark": "#fbbf24"
+      },
+      "warning-soft": {
+        "role": "status",
+        "displayName": "주의 바탕",
+        "canonical": "#fffbeb",
+        "oklch": "oklch(98.7% 0.021 95.3)",
+        "tonalRamp": [
+          "#1f0100",
+          "#451200",
+          "#6e2a00",
+          "#9b4400",
+          "#c1662f",
+          "#de8f64",
+          "#f9b896",
+          "#ffe2c8"
+        ],
+        "cssVar": "--palette-warning-soft",
+        "dark": "#451a03"
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "실패",
+        "canonical": "#c62828",
+        "oklch": "oklch(53.9% 0.194 26.7)",
+        "tonalRamp": [
+          "#260000",
+          "#500000",
+          "#7f080e",
+          "#b02122",
+          "#d84b44",
+          "#f47c72",
+          "#ffaba0",
+          "#ffd8cf"
+        ],
+        "cssVar": "--palette-danger",
+        "dark": "#f87171"
+      },
+      "danger-soft": {
+        "role": "status",
+        "displayName": "실패 바탕",
+        "canonical": "#fef2f2",
+        "oklch": "oklch(97.1% 0.013 17.4)",
+        "tonalRamp": [
+          "#260000",
+          "#500000",
+          "#7f080e",
+          "#b02122",
+          "#d84b44",
+          "#f47c72",
+          "#ffaba0",
+          "#ffd8cf"
+        ],
+        "cssVar": "--palette-danger-soft",
+        "dark": "#450a0a"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display 28",
+        "purpose": "큰 숫자(홈 집계, 화상 답변 남은 시간)와 공개 사전 신청 화면 제목. text-2xl."
+      },
+      "headline": {
+        "displayName": "Headline 22",
+        "purpose": "화면 제목 한 줄(PageHeader, 작업공간 인터뷰 제목). text-xl."
+      },
+      "title": {
+        "displayName": "Title 18",
+        "purpose": "대화상자 제목, 섹션 제목(h2), 핵심 발언 인용(500). text-lg."
+      },
+      "transcript": {
+        "displayName": "Transcript 16",
+        "purpose": "전사문 문장 읽기·교정. text-md."
+      },
+      "body": {
+        "displayName": "Body 14",
+        "purpose": "기본 본문, 입력 글자. 전역 ss06. text-base."
+      },
+      "control": {
+        "displayName": "Control 14/500",
+        "purpose": "버튼, 밑줄 탭, 메뉴 항목, 활성 내비. text-base font-medium."
+      },
+      "body-sm": {
+        "displayName": "Body-sm 13",
+        "purpose": "보조 설명, 화자 이름(500), 재생 시각, 작은 버튼. text-sm."
+      },
+      "label": {
+        "displayName": "Label 12/500",
+        "purpose": "상태 칩, 키캡. text-xs font-medium."
+      },
+      "caption": {
+        "displayName": "Caption 12",
+        "purpose": "문장 시각, 시간 눈금, 도움말, 오류 줄. text-xs."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pop",
+        "value": "0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.08)",
+        "purpose": "떠 있는 것에만: 메뉴, 팝오버, 선택 목록, 대화상자, 시트, 옆 시트, 토스트, 떠오른 저장 막대. --shadow-pop."
+      },
+      {
+        "name": "card",
+        "value": "0 1px 2px rgb(15 23 42 / 0.04)",
+        "purpose": "세그먼트 탭의 선택 칸, 저장 막대 위 오류 안내. 카드에는 쓰지 않는다. --shadow-card."
+      },
+      {
+        "name": "focus-ring-field",
+        "value": "0 0 0 3px color-mix(in srgb, var(--ring) 15%, transparent)",
+        "purpose": "입력·선택·문장 글 칸의 포커스 링(테두리는 보라로 바뀜)."
+      },
+      {
+        "name": "highlighter",
+        "value": "inset 0 -0.45em 0 var(--highlight)",
+        "purpose": "mark(핵심 발언·찾기 일치)의 아래쪽 형광 줄."
+      },
+      {
+        "name": "deep-link-flash",
+        "value": "0 0 0 3px var(--highlight)",
+        "purpose": "딥링크로 찾아온 문장의 노랑 링. 2.4초 동안 한 번 들어왔다 빠진다(seg-flash)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-studio",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "모든 들어오는 움직임과 기본 전환(--default-transition-timing-function)."
+      },
+      {
+        "name": "ease-studio-in",
+        "value": "cubic-bezier(0.55, 0, 0.75, 0.2)",
+        "purpose": "닫힐 때만(scrim·pop·menu·sheet 퇴장)."
+      },
+      {
+        "name": "duration-press",
+        "value": "120ms",
+        "purpose": ".press 누름 반응(0.98배), 메뉴 퇴장."
+      },
+      {
+        "name": "duration-default",
+        "value": "160ms",
+        "purpose": "Tailwind transition-* 기본 시간."
+      },
+      {
+        "name": "duration-fade",
+        "value": "220ms",
+        "purpose": "fade-in, 대화상자 막 등장, 파형 위 현재 문장 구간(--now-region) 이동."
+      },
+      {
+        "name": "duration-enter",
+        "value": "320ms",
+        "purpose": ".enter 떠오름(8px), 시트 등장."
+      },
+      {
+        "name": "menu-in",
+        "value": "180ms ease-studio, 위로 4px",
+        "purpose": ".anim-menu (드롭다운·팝오버·선택 목록·툴팁)."
+      },
+      {
+        "name": "pop-in / pop-out",
+        "value": "240ms / 140ms, 6px + 0.98배",
+        "purpose": ".anim-pop (대화상자)."
+      },
+      {
+        "name": "sheet-in / sheet-out",
+        "value": "320ms / 200ms, 옆에서 100%",
+        "purpose": ".anim-sheet-left/right (모바일 메뉴, 옆 시트)."
+      },
+      {
+        "name": "tab-indicator",
+        "value": "300ms transform",
+        "purpose": "밑줄 탭의 2px 보라 선이 탭 사이를 옮겨 간다."
+      },
+      {
+        "name": "enter-stagger",
+        "value": "45ms 간격, 최대 6개",
+        "purpose": ".enter-stagger 목록 차례 등장."
+      },
+      {
+        "name": "wave-in",
+        "value": "720ms, 왼쪽부터 clip-path",
+        "purpose": "파형이 처음 그려질 때 한 번."
+      },
+      {
+        "name": "capsule-listen",
+        "value": "1.1s infinite, 막대마다 110ms 지연, scaleY 0.35↔1",
+        "purpose": "캡슐 막대 live — 실제 처리 중일 때만."
+      },
+      {
+        "name": "skeleton",
+        "value": "1.4s ease-in-out infinite, 불투명도 1↔0.55",
+        "purpose": "Skeleton(.shimmer) 불러오는 자리. 그라데이션 없음."
+      },
+      {
+        "name": "progress-slide",
+        "value": "1.3s infinite",
+        "purpose": "진행률을 모를 때 진행 막대의 짧은 조각."
+      },
+      {
+        "name": "seg-flash",
+        "value": "2.4s, 1회",
+        "purpose": "딥링크로 찾아온 문장 강조."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce) → animation/transition 0.01ms, 반복 1회",
+        "purpose": "전역 규칙. 모든 움직임이 이 아래에 있어야 한다."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px",
+        "note": "여백 24px, 문장 줄 시각 열, 옆 시트 480px"
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "note": "영상 재생 덱 2열"
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "note": "왼쪽 240px 사이드바, 여백 32px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px",
+        "note": "작업공간 헤더 메타 표시"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "채운 보라 버튼. 한 화면에 하나(저장, 정리하기 등 주요 행동).",
+      "html": "<button class=\"ds-btn ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/></svg> 저장</button>",
+      "css": ".ds-btn { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 16px; border-radius: 8px; border: 1px solid transparent; font-size: 14px; line-height: 22px; font-weight: 500; white-space: nowrap; cursor: pointer; transition-property: transform, background-color, color, border-color; transition-duration: 120ms; transition-timing-function: var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn svg { width: 16px; height: 16px; flex-shrink: 0; } .ds-btn:active { transform: scale(0.98); } .ds-btn:focus-visible { outline: 2px solid var(--ring, #7a3bff); outline-offset: 2px; } .ds-btn-primary { background: var(--primary, #7a3bff); color: var(--primary-foreground, #ffffff); } .ds-btn-primary:hover { background: var(--primary-hover, #6429e6); } .ds-btn-primary:active { background: var(--primary-pressed, #5a23cc); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "흰 바탕 + 1px 선. 다음 할 일, 새 인터뷰처럼 두 번째 행동.",
+      "html": "<button class=\"ds-btn ds-btn-outline\">정리 검토하기 <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 16px; border-radius: 8px; border: 1px solid transparent; font-size: 14px; line-height: 22px; font-weight: 500; white-space: nowrap; cursor: pointer; transition-property: transform, background-color, color, border-color; transition-duration: 120ms; transition-timing-function: var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn svg { width: 16px; height: 16px; flex-shrink: 0; } .ds-btn:active { transform: scale(0.98); } .ds-btn:focus-visible { outline: 2px solid var(--ring, #7a3bff); outline-offset: 2px; } .ds-btn-outline { background: var(--card, #ffffff); color: var(--foreground, #0f172a); border-color: var(--border, #e2e8f0); } .ds-btn-outline:hover { background: var(--muted, #f5f5f5); border-color: var(--input, #ced0d1); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "바탕 없이 hover 때만 회색 면. 정보·실행 취소·변경 취소 같은 조용한 행동.",
+      "html": "<button class=\"ds-btn ds-btn-ghost\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/></svg> 정보</button>",
+      "css": ".ds-btn { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 16px; border-radius: 8px; border: 1px solid transparent; font-size: 14px; line-height: 22px; font-weight: 500; white-space: nowrap; cursor: pointer; transition-property: transform, background-color, color, border-color; transition-duration: 120ms; transition-timing-function: var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn svg { width: 16px; height: 16px; flex-shrink: 0; } .ds-btn:active { transform: scale(0.98); } .ds-btn:focus-visible { outline: 2px solid var(--ring, #7a3bff); outline-offset: 2px; } .ds-btn-ghost { background: transparent; color: var(--foreground, #0f172a); } .ds-btn-ghost:hover { background: var(--muted, #f5f5f5); }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "36px, 8px 모서리, 진한 선. 포커스 때 보라 테두리 + 3px 옅은 보라 링.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">인터뷰 이름</span><input class=\"ds-input\" type=\"text\" placeholder=\"예: 공방 플랫폼 창업기 인터뷰\" /><span class=\"ds-field-hint\">나중에 바꿀 수 있어요.</span></label>",
+      "css": ".ds-field { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: grid; gap: 6px; max-width: 320px; } .ds-field-label { font-size: 13px; line-height: 1; font-weight: 500; color: var(--foreground, #0f172a); } .ds-field-hint { font-size: 12px; line-height: 18px; color: var(--muted-foreground, #575b5c); } .ds-input { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; height: 36px; width: 100%; padding: 4px 12px; border-radius: 8px; border: 1px solid var(--input, #ced0d1); background: var(--card, #ffffff); color: var(--foreground, #0f172a); font-size: 14px; transition: border-color 160ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)), box-shadow 160ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-input::placeholder { color: var(--subtle-foreground, #6b6e71); } .ds-input:focus-visible { outline: none; border-color: var(--ring, #7a3bff); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring, #7a3bff) 15%, transparent); }"
+    },
+    {
+      "name": "Status Chips",
+      "kind": "chip",
+      "refersTo": "chip-info",
+      "description": "6px 모서리, 12px/500. 색은 뜻이 있을 때만, 진행 중일 때만 캡슐 막대가 움직인다.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chip ds-chip-neutral\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 6v6h4.5\"/></svg> 대기 중</span><span class=\"ds-chip ds-chip-info\"><span class=\"ds-cb ds-cb-xs\" data-live=\"true\" aria-hidden=\"true\"><span style=\"--s:0.42;--i:0\"></span><span style=\"--s:0.7;--i:1\"></span><span style=\"--s:1;--i:2\"></span><span style=\"--s:0.7;--i:3\"></span><span style=\"--s:0.42;--i:4\"></span></span> 받아쓰는 중</span><span class=\"ds-chip ds-chip-warning\"><span class=\"ds-dot\"></span>정리 검토</span><span class=\"ds-chip ds-chip-success\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg> 검토 완료</span><span class=\"ds-chip ds-chip-danger\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg> 받아쓰기 실패</span><span class=\"ds-chip ds-chip-demo\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 2v7.5a2 2 0 0 1-.2.9L4.7 20.6a1 1 0 0 0 .9 1.4h12.8a1 1 0 0 0 .9-1.4l-5.1-10.2a2 2 0 0 1-.2-.9V2\"/><path d=\"M8.5 2h7\"/><path d=\"M7 16h10\"/></svg> 데모</span></div>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; border-radius: 6px; border: 1px solid transparent; font-size: 12px; line-height: 18px; font-weight: 500; white-space: nowrap; } .ds-chip svg { width: 12px; height: 12px; stroke-width: 2; } .ds-dot { width: 6px; height: 6px; border-radius: 9999px; background: currentColor; } .ds-chip-neutral { background: var(--muted, #f5f5f5); color: var(--muted-foreground, #575b5c); } .ds-chip-info { background: var(--info-soft, #f1ebff); color: var(--secondary-foreground, #5a23cc); } .ds-chip-warning { background: var(--warning-soft, #fffbeb); color: var(--warning, #b45309); } .ds-chip-success { background: var(--success-soft, #f0fdf4); color: var(--success, #15803d); } .ds-chip-danger { background: var(--destructive-soft, #fef2f2); color: var(--destructive, #c62828); } .ds-chip-demo { background: var(--demo-soft, #f1ebff); color: var(--demo, #7a3bff); border-color: color-mix(in srgb, var(--demo, #7a3bff) 25%, transparent); } .ds-cb { display: inline-flex; align-items: center; gap: calc(var(--bar-w) * 0.7); height: var(--bar-h); } .ds-cb > span { display: block; width: var(--bar-w); height: 100%; border-radius: 999px; background: currentColor; transform: scaleY(var(--s)); } .ds-cb-xs { --bar-w: 2px; --bar-h: 10px; } .ds-cb[data-live='true'] > span { animation: ds-capsule-listen 1.1s var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)) infinite; animation-delay: calc(var(--i) * 110ms); } @keyframes ds-capsule-listen { 0%, 100% { transform: scaleY(0.35); } 45% { transform: scaleY(1); } } @media (prefers-reduced-motion: reduce) { .ds-cb > span { animation: none !important; } }"
+    },
+    {
+      "name": "Workspace Tabs",
+      "kind": "nav",
+      "refersTo": "tab-underline",
+      "description": "작업 순서 4탭. 44px, 14px/500, 선택된 탭 아래 2px 보라 선이 옮겨 간다.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"인터뷰 작업 단계\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 19v3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/></svg> 녹음</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/></svg> 전사문</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/><path d=\"M13 6h8\"/><path d=\"M13 12h8\"/><path d=\"M13 18h8\"/></svg> 정리</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/><path d=\"M12 15V3\"/></svg> 내보내기</button></div>",
+      "css": ".ds-tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border, #e2e8f0); } .ds-tab { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; position: relative; display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 12px; border: 0; background: none; font-size: 14px; font-weight: 500; color: var(--muted-foreground, #575b5c); cursor: pointer; transition: color 160ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-tab svg { width: 16px; height: 16px; } .ds-tab:hover { color: var(--foreground, #0f172a); } .ds-tab[aria-selected='true'] { color: var(--foreground, #0f172a); } .ds-tab[aria-selected='true']::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--primary, #7a3bff); } .ds-tab:focus-visible { outline: 2px solid var(--ring, #7a3bff); outline-offset: 2px; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "흰 면 + 1px 머리카락 선, 12px 모서리, 그림자 없음, 안쪽 20px.",
+      "html": "<div class=\"ds-card\"><h3 class=\"ds-card-title\">요약</h3><p class=\"ds-card-desc\">예시 데이터 · 원문 문장을 근거로 만든 초안이에요.</p><p class=\"ds-card-body\">지역 공방이 온라인 판로가 없어 문을 닫는 문제에서 출발한 플랫폼 창업기예요.</p></div>",
+      "css": ".ds-card { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; max-width: 420px; border: 1px solid var(--border, #e2e8f0); border-radius: 12px; background: var(--card, #ffffff); color: var(--card-foreground, #0f172a); padding: 20px; } .ds-card-title { margin: 0; font-size: 14px; line-height: 22px; font-weight: 600; } .ds-card-desc { margin: 4px 0 12px; font-size: 13px; line-height: 20px; color: var(--muted-foreground, #575b5c); } .ds-card-body { margin: 0; font-size: 14px; line-height: 22px; word-break: keep-all; }"
+    },
+    {
+      "name": "Capsule Bars + Play",
+      "kind": "custom",
+      "refersTo": "capsule-bar",
+      "description": "로고의 음성 막대. 멈춤(로고 비율) · live(처리 중) · levels(재생 음량). 옆은 40px 원형 재생 버튼.",
+      "html": "<div class=\"ds-cb-row\"><button class=\"ds-play\" aria-label=\"재생\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polygon points=\"6 3 20 12 6 21 6 3\" fill=\"currentColor\"/></svg></button><span class=\"ds-cb-time\">00:12.40 <span>/ 01:01</span></span><span class=\"ds-cb-wrap ds-cb-idle\"><span class=\"ds-cb ds-cb-sm\" aria-hidden=\"true\"><span style=\"--s:0.42;--i:0\"></span><span style=\"--s:0.7;--i:1\"></span><span style=\"--s:1;--i:2\"></span><span style=\"--s:0.7;--i:3\"></span><span style=\"--s:0.42;--i:4\"></span></span></span><span class=\"ds-cb-wrap ds-cb-on\"><span class=\"ds-cb ds-cb-sm\" aria-hidden=\"true\"><span style=\"--s:0.3;--i:0\"></span><span style=\"--s:0.62;--i:1\"></span><span style=\"--s:0.9;--i:2\"></span><span style=\"--s:0.55;--i:3\"></span><span style=\"--s:0.28;--i:4\"></span></span></span><span class=\"ds-cb-wrap ds-cb-on\"><span class=\"ds-cb ds-cb-lg\" data-live=\"true\" aria-hidden=\"true\"><span style=\"--s:0.42;--i:0\"></span><span style=\"--s:0.7;--i:1\"></span><span style=\"--s:1;--i:2\"></span><span style=\"--s:0.7;--i:3\"></span><span style=\"--s:0.42;--i:4\"></span></span></span></div>",
+      "css": ".ds-cb-row { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: flex; align-items: center; gap: 16px; } .ds-play { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 9999px; background: var(--primary, #7a3bff); color: var(--primary-foreground, #ffffff); cursor: pointer; transition: background-color 120ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)), transform 120ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-play:hover { background: var(--primary-hover, #6429e6); } .ds-play:active { transform: scale(0.98); } .ds-play:focus-visible { outline: 2px solid var(--ring, #7a3bff); outline-offset: 2px; } .ds-cb-time { font-size: 13px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--foreground, #0f172a); } .ds-cb-time span { font-weight: 400; color: var(--subtle-foreground, #6b6e71); } .ds-cb-idle { color: color-mix(in srgb, var(--subtle-foreground, #6b6e71) 60%, transparent); } .ds-cb-on { color: var(--primary, #7a3bff); } .ds-cb { display: inline-flex; align-items: center; gap: calc(var(--bar-w) * 0.7); height: var(--bar-h); } .ds-cb > span { display: block; width: var(--bar-w); height: 100%; border-radius: 999px; background: currentColor; transform: scaleY(var(--s)); transition: transform 140ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-cb-sm { --bar-w: 2.5px; --bar-h: 14px; } .ds-cb-lg { --bar-w: 4px; --bar-h: 28px; } .ds-cb[data-live='true'] > span { animation: ds-capsule-listen 1.1s var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)) infinite; animation-delay: calc(var(--i) * 110ms); } @keyframes ds-capsule-listen { 0%, 100% { transform: scaleY(0.35); } 45% { transform: scaleY(1); } } @media (prefers-reduced-motion: reduce) { .ds-cb > span { animation: none !important; } }"
+    },
+    {
+      "name": "Transcript Segment",
+      "kind": "custom",
+      "refersTo": "segment-row",
+      "description": "읽기 모드 문장 줄. 4rem 시각 열 + 화자 13px + 문장 16px/28px. 현재 문장은 형광펜 옅은 노랑 + 보라 시각.",
+      "html": "<ol class=\"ds-segs\"><li class=\"ds-seg\" aria-current=\"true\"><button class=\"ds-seg-time\">00:06</button><div><div class=\"ds-seg-speaker\">김대표</div><p class=\"ds-seg-text\">대학 때부터 지역 공방들이 온라인 판로가 없어 문을 닫는 걸 보고, 플랫폼을 만들고 싶었습니다.</p></div></li><li class=\"ds-seg\"><button class=\"ds-seg-time\">00:12</button><div><div class=\"ds-seg-speaker\">인터뷰어</div><p class=\"ds-seg-text\">처음 일 년 동안 가장 어려웠던 점은 무엇이었나요?</p></div></li></ol>",
+      "css": ".ds-segs { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; list-style: none; margin: 0; padding: 8px; display: grid; gap: 2px; border: 1px solid var(--border, #e2e8f0); border-radius: 12px; background: var(--card, #ffffff); max-width: 640px; } .ds-seg { display: grid; grid-template-columns: 4rem minmax(0, 1fr); column-gap: 12px; padding: 10px 12px; border-radius: 8px; transition: background-color 200ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-seg:hover { background: color-mix(in srgb, var(--muted, #f5f5f5) 40%, transparent); } .ds-seg[aria-current='true'] { background: var(--now-row, var(--highlight-soft, #fffbeb)); } .ds-seg-time { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; align-self: start; margin-top: 2px; height: 24px; padding: 0 4px; border: 0; border-radius: 6px; background: none; font-size: 12px; font-variant-numeric: tabular-nums; color: var(--subtle-foreground, #6b6e71); cursor: pointer; transition: color 160ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)), background-color 160ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-seg-time:hover { background: var(--muted, #f5f5f5); color: var(--primary, #7a3bff); } .ds-seg[aria-current='true'] .ds-seg-time { color: var(--primary, #7a3bff); font-weight: 500; } .ds-seg-speaker { font-size: 13px; line-height: 24px; font-weight: 500; color: var(--muted-foreground, #575b5c); } .ds-seg[aria-current='true'] .ds-seg-speaker { color: var(--foreground, #0f172a); } .ds-seg-text { margin: 4px 0 0; font-size: 16px; line-height: 28px; color: var(--foreground, #0f172a); word-break: keep-all; }"
+    },
+    {
+      "name": "Floating Save Bar",
+      "kind": "custom",
+      "refersTo": "save-bar-floating",
+      "description": "바뀐 것이 있을 때만 아래에서 떠오르는 저장 막대. 주의 색 40% 테두리 + pop 그림자.",
+      "html": "<div class=\"ds-savebar\" role=\"region\" aria-label=\"저장 상태\"><p class=\"ds-savebar-status\"><span class=\"ds-savebar-dot\"></span><span>고친 내용 <b>3</b>곳이 아직 저장되지 않았어요</span></p><div class=\"ds-savebar-actions\"><button class=\"ds-sb-icon\" aria-label=\"실행 취소\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 0 11H11\"/></svg></button><button class=\"ds-sb-ghost\">변경 취소</button><button class=\"ds-sb-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7\"/><path d=\"M7 3v4a1 1 0 0 0 1 1h7\"/></svg> 저장</button></div></div>",
+      "css": ".ds-savebar { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-height: 48px; padding: 8px 12px; border: 1px solid color-mix(in srgb, var(--warning, #b45309) 40%, transparent); border-radius: 12px; background: var(--card, #ffffff); box-shadow: var(--shadow-pop, 0 1px 2px rgb(15 23 42 / 0.06), 0 8px 24px rgb(15 23 42 / 0.08)); max-width: 720px; } .ds-savebar-status { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 13px; font-weight: 500; color: var(--foreground, #0f172a); } .ds-savebar-status b { font-weight: 500; font-variant-numeric: tabular-nums; } .ds-savebar-dot { width: 8px; height: 8px; border-radius: 9999px; background: var(--warning, #b45309); } .ds-savebar-actions { margin-left: auto; display: flex; align-items: center; gap: 4px; } .ds-sb-icon, .ds-sb-ghost, .ds-sb-primary { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; border: 0; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; transition: background-color 120ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)), transform 120ms var(--ease-studio, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-sb-icon { width: 32px; background: transparent; color: var(--foreground, #0f172a); } .ds-sb-ghost { padding: 0 12px; background: transparent; color: var(--foreground, #0f172a); } .ds-sb-icon:hover, .ds-sb-ghost:hover { background: var(--muted, #f5f5f5); } .ds-sb-primary { padding: 0 12px; background: var(--primary, #7a3bff); color: var(--primary-foreground, #ffffff); } .ds-sb-primary:hover { background: var(--primary-hover, #6429e6); } .ds-sb-icon svg, .ds-sb-primary svg { width: 16px; height: 16px; } .ds-sb-icon:active, .ds-sb-ghost:active, .ds-sb-primary:active { transform: scale(0.98); } .ds-sb-icon:focus-visible, .ds-sb-ghost:focus-visible, .ds-sb-primary:focus-visible { outline: 2px solid var(--ring, #7a3bff); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "듣고 고치는 원고",
+    "overview": "이 시스템은 인터뷰 녹음을 '듣고 고치는 원고'로 다룹니다. 화면의 주인은 파형과 문장이고, 메뉴·버튼·상태 표시는 종이 여백처럼 물러섭니다. 흰 종이 바탕(paper)과 슬레이트 잉크 글자(ink), 회색 면(surface)과 머리카락 선(line)으로 짠 평면 위에서, 보라 한 점이 '지금 들리는 곳, 지금 고른 것, 다음에 누를 것'만 가리킵니다.\n\n밀도는 30분에서 2시간 이어서 앉아 쓰는 작업 도구의 밀도입니다. 본문 14px, 전사문 읽기 16px, 메타 12px로 한 화면에 문장이 많이 보이게 하되 줄 높이를 넉넉히 둡니다. 장식은 로고에서 온 두 가지뿐입니다. 로고의 음성 막대(캡슐 막대)가 파형·처리 중 표시·음량 표시를 그리고, 로고의 따옴표가 핵심 발언을 엽니다. 브랜드 사물 사진(연회색 스튜디오에 보라 사물 하나)은 빈 화면과 첫 화면에만 둡니다.\n\n움직임은 짧고 한 번입니다. 들어오는 것은 하나의 곡선(cubic-bezier(0.22, 1, 0.36, 1))으로 8px 떠오르고, 닫히는 것은 짝 곡선으로 더 빨리 빠집니다. 계속 움직이는 것은 실제로 처리 중인 캡슐 막대뿐이며, 운영체제의 움직임 줄이기 설정이 켜지면 전부 멈춥니다. 그라데이션·글로우·유리 효과는 쓰지 않습니다(브랜드 약속).",
+    "keyCharacteristics": [
+      "흰 종이 + 슬레이트 잉크 + 1px 머리카락 선의 평면. 그림자는 떠 있는 것에만.",
+      "보라 #7A3BFF 한 색이 주요 행동·선택·재생 진행을 맡고, 노랑 형광펜이 '지금 들리는 문장'을 맡는다.",
+      "Pretendard 한 가족, 7단계 크기, 400/500/600 세 굵기.",
+      "모서리 6·8·12 세 단계. 완전한 원은 캡슐 막대와 원형 재생 버튼 같은 '소리' 모양에만.",
+      "로고의 캡슐 막대가 시그니처: 처리 중이면 움직이고, 재생 중이면 음량을 따르고, 아니면 로고 비율로 서 있다.",
+      "밝은 화면과 어두운 화면은 같은 이름의 팔레트를 바꿔 끼울 뿐, 컴포넌트는 한 벌."
+    ],
+    "rules": [
+      {
+        "name": "The Palette-Only Rule",
+        "body": "색은 `src/app/globals.css` 의 `--palette-*` 만 바꿉니다. `:root` 가 밝은 화면, `.dark` 가 어두운 화면이고, 화면 토큰(`--primary`, `--background` …), 파생 변수(`--now-row`, `--now-region`)와 Tailwind 색(`brand-*`, `mist-*`, `navy-*`)은 모두 같은 파일에서 이 팔레트를 가리킵니다. 컴포넌트 안에 hex 를 직접 쓰지 않습니다. 예외는 테마와 무관하게 PNG 로 저장되는 핵심 발언 카드뿐입니다.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Violet Rule",
+        "body": "스튜디오 보라는 세 가지 뜻에만 씁니다: 주요 행동(채운 버튼), 선택(선택된 탭·활성 내비 아이콘·체크·현재 문장의 시각), 재생 진행(들은 파형·재생 헤드·진행 막대·재생 중 음량). 채운 보라 버튼은 한 화면에 하나이고, 다음 할 일 같은 두 번째 행동은 outline 이나 ghost 로 둡니다.",
+        "section": "colors"
+      },
+      {
+        "name": "The Highlighter Rule",
+        "body": "노랑은 '지금 들리는 문장'과 '찾은 곳'만 칠합니다. 상태나 경고를 노랑으로 표시하지 않습니다(경고는 주의 색 #B45309). 재생 중 문장은 직접 색 대신 `--now-row`·`--now-region` 으로 칠해 어두운 화면에서 중립 면으로 바뀌게 합니다.",
+        "section": "colors"
+      },
+      {
+        "name": "The Seven Steps Rule",
+        "body": "글자 크기는 `text-xs` 12 · `text-sm` 13 · `text-base` 14 · `text-md` 16 · `text-lg` 18 · `text-xl` 22 · `text-2xl` 28 일곱 단계만 씁니다. `text-[13px]` 같은 임의 크기를 만들지 않습니다.",
+        "section": "typography"
+      },
+      {
+        "name": "The Three Weights Rule",
+        "body": "굵기는 400(본문)·500(조작·칩·강조)·600(제목) 셋뿐입니다. 700 이상은 쓰지 않습니다.",
+        "section": "typography"
+      },
+      {
+        "name": "The Keep-All Rule",
+        "body": "한국어는 어절 단위로 줄을 바꿉니다(`word-break: keep-all`, 넘치면 `overflow-wrap: anywhere`). 제목은 `text-wrap: balance`, 문단은 `pretty`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "쉬는 면은 평면에 1px 선입니다. `shadow-pop` 은 떠 있는 것에만, 카드에는 그림자를 주지 않습니다.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Live-Only Rule",
+        "body": "캡슐 막대는 실제로 무언가를 처리하는 동안에만 움직입니다. 장식 루프로 돌리지 않고, 처리 중 표시에 다른 스피너를 쓰지 않습니다.",
+        "section": "components"
+      },
+      {
+        "name": "The One Curve Rule",
+        "body": "새 움직임도 --ease-studio 하나로 만들고, 닫힘에만 --ease-studio-in 을 씁니다. 튀는 스프링·바운스 곡선을 더하지 않습니다.",
+        "section": "components"
+      },
+      {
+        "name": "The Reduced Motion Rule",
+        "body": "운영체제의 움직임 줄이기 설정이 켜지면 `globals.css` 의 전역 규칙이 모든 애니메이션과 전환을 0.01ms 로 줄이고 반복을 1회로 멈춥니다. 새 애니메이션은 이 규칙을 벗어나는 방식(JS 타이머로 도는 루프 등)으로 만들지 않습니다.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** 색을 바꿀 때는 `src/app/globals.css` 의 `--palette-*` 만 고칩니다(`:root` 밝은 화면, `.dark` 어두운 화면).",
+      "**Do** 스튜디오 보라(#7A3BFF)는 주요 행동·선택·재생 진행에만 쓰고, 채운 보라 버튼은 한 화면에 하나만 둡니다.",
+      "**Do** 로고 보라(#6A38FD)는 로고와 핵심 발언 따옴표에만 씁니다.",
+      "**Do** 글자 크기는 12 · 13 · 14 · 16 · 18 · 22 · 28px 일곱 단계(`text-xs` ~ `text-2xl`), 굵기는 400 · 500 · 600 만 씁니다.",
+      "**Do** 모서리는 6px(칩) · 8px(버튼·입력·문장 줄) · 12px(카드·패널·대화상자)로, 완전한 원은 캡슐 막대·원형 재생 버튼·스위치·점에만 씁니다.",
+      "**Do** 쉬는 면은 평면 + 1px 머리카락 선으로 두고, `shadow-pop` 은 메뉴·대화상자·시트·토스트·떠오른 저장 막대처럼 떠 있는 것에만 줍니다.",
+      "**Do** 처리 중 표시는 캡슐 막대 `live` 로, 불러오는 자리는 Skeleton(`.shimmer`)으로 보입니다.",
+      "**Do** 모든 움직임은 `cubic-bezier(0.22, 1, 0.36, 1)` 하나로 만들고, 움직임 줄이기 설정을 존중합니다.",
+      "**Do** 화면 문구는 해요체로 쓰고, 용어는 PRODUCT.md 의 화면 표준 용어집을 따릅니다. 기술 단어는 설정·고급 설정에서만 씁니다.",
+      "**Do** 데모·연결 필요 표시는 지우지 않고 데모 칩과 연결 상태로 정직하게 보입니다.",
+      "**Do** 숫자(시각·개수·진행률)에는 `.tabular` 를 붙입니다.",
+      "**Do** 새 브랜드 사진을 넣으면 `public/brand/manifest.json` 에 생성 모델과 프롬프트를 남깁니다."
+    ],
+    "donts": [
+      "**Don't** 그라데이션(배경·글자·버튼·막 모두)을 쓰지 않습니다. 불러오는 자리도 한 색이 옅어졌다 돌아올 뿐입니다.",
+      "**Don't** 글로우(번지는 발광 그림자)나 `backdrop-blur`·유리 효과를 쓰지 않습니다. 대화상자 뒤 막은 잉크 한 색의 반투명입니다.",
+      "**Don't** 카드·목록 항목·알림의 한쪽 변에만 굵은 색 띠(`border-l-4` 류)를 붙이지 않습니다. 상태는 칩과 1px 전체 테두리로 보입니다.",
+      "**Don't** 제목 위에 작은 라벨(eyebrow, 대문자·자간 넓힌 머리말)을 달지 않습니다.",
+      "**Don't** 이모지를 화면 문구나 아이콘 대신 쓰지 않습니다. 아이콘은 lucide 선 아이콘(선 굵기 1.75)입니다.",
+      "**Don't** `animate-pulse` · `animate-spin` · `animate-bounce` 를 쓰지 않습니다.",
+      "**Don't** `transition-all` 을 쓰지 않습니다. 바꾸는 속성만 이름으로 적습니다.",
+      "**Don't** `text-[13px]` 같은 임의 px 글자 크기나 700 이상의 굵기를 쓰지 않습니다.",
+      "**Don't** 컴포넌트 안에 hex 색을 직접 쓰지 않습니다(PNG 로 저장되는 핵심 발언 카드만 예외).",
+      "**Don't** 캡슐 막대를 실제 처리와 상관없는 장식 루프로 돌리지 않습니다.",
+      "**Don't** 버튼이나 카드를 알약 모양(완전한 원 모서리)으로 만들지 않습니다."
+    ]
+  }
+}

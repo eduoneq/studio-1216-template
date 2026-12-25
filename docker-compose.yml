@@ -1,0 +1,47 @@
+# 스튜디오1216 — 단일 서버 배포
+#
+#   cp .env.example .env        # STUDIO_PASSWORD, API 키 등 설정
+#   docker compose up -d --build                 # 앱만 (OpenAI·Groq 등 외부 STT 또는 브라우저 Whisper 사용)
+#   docker compose --profile stt up -d --build   # 앱 + 자체 호스팅 Whisper(faster-whisper) — STT 이용료 없음
+#
+# 데이터(SQLite·업로드 원본·문서·비주얼)는 studio-data 볼륨에 저장됩니다. 백업 대상입니다.
+
+services:
+  app:
+    build: .
+    image: studio-1216:latest
+    restart: unless-stopped
+    ports:
+      # APP_BIND 를 비워 두면 모든 주소(IPv4·IPv6)에 공개. 앞단 프록시(Caddy·Nginx)를 같은 서버에 두면
+      # .env 에 APP_BIND=127.0.0.1 — 프록시를 거치지 않는 직접 접속을 막는다
+      - "${APP_BIND:+${APP_BIND}:}${APP_PORT:-3000}:3000"
+    env_file:
+      - .env
+    environment:
+      DATA_DIR: /data
+      # --profile stt 로 함께 띄운 경우 .env 에 아래처럼 설정하세요:
+      #   STT_BASE_URL=http://stt:8000/v1
+      #   STT_MODEL=large-v3-turbo
+      #   STT_LABEL=자체 Whisper 서버
+    volumes:
+      - studio-data:/data
+
+  stt:
+    profiles: ["stt"]
+    build: ./stt-server
+    image: studio-1216-stt:latest
+    restart: unless-stopped
+    environment:
+      WHISPER_MODEL: ${WHISPER_MODEL:-large-v3-turbo}
+      WHISPER_DEVICE: ${WHISPER_DEVICE:-auto}
+      # 외부에 포트를 열 경우 키를 설정하고 앱의 STT_API_KEY 에도 같은 값을 넣으세요
+      STT_SERVER_API_KEY: ${STT_SERVER_API_KEY:-}
+    volumes:
+      - whisper-models:/models
+    # 앱 컨테이너에서만 접근 (외부 공개가 필요하면 ports 를 추가)
+    expose:
+      - "8000"
+
+volumes:
+  studio-data:
+  whisper-models:

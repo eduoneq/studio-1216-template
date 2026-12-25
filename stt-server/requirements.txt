@@ -1,0 +1,37 @@
+# 스튜디오1216 STT 서버 (faster-whisper) — 고정 버전 (Python 3.12–3.13 — numpy 2.5 요구, 2026-11 검증)
+# 직접 의존성
+faster-whisper==1.2.1
+fastapi==0.162.2
+uvicorn==0.54.0
+python-multipart==0.0.33
+
+# 전이 의존성 (pip freeze — 재현 가능한 설치)
+annotated-doc==0.0.5
+annotated-types==0.8.0
+anyio==4.16.0
+av==18.1.0  # 19.x 는 faster-whisper 1.2.1 의 av.open(metadata_errors=) 와 호환되지 않음
+click==8.5.1
+ctranslate2==4.8.5
+filelock==4.2.10
+flatbuffers==25.12.19
+fsspec==2026.9.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore2==2.16.0
+httpx2==2.16.0
+huggingface_hub==2.4.0
+idna==3.20
+numpy==2.5.4
+onnxruntime==1.31.1
+opentelemetry-api==1.45.2
+packaging==26.3
+protobuf==7.36.2
+pydantic==2.14.3
+pydantic_core==2.50.4
+PyYAML==6.0.3
+starlette==1.10.0
+tokenizers==0.23.3
+tqdm==4.70.1
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
